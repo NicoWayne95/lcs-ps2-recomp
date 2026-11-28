@@ -1,11 +1,9 @@
 
-<h1 align="center">LCS Recomp</h1>
+<h1 align="center">Liberty City Stories. Recompiled for PC.</h1>
 
 <p align="center">
   <img src="LCS_recomp2.png" alt="LCS Recomp — Unofficial Concept Artwork" width="320">
 </p>
-
-<h3 align="center">Liberty City Stories. Recompiled for PC.</h3>
 
 <p align="center">
   An unofficial native PC recompilation of<br>
