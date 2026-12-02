@@ -66,9 +66,23 @@ The project aims to preserve the original game's atmosphere, gameplay and visual
 Experience Liberty City with higher rendering resolutions, improved performance, modern input options, configurable graphics settings and optional HD texture replacements.
 
 > [!IMPORTANT]
-> LCS Recomp is an independent, solo-developed fan project maintained in my spare time.
+> **Independent Solo Development**
 >
-> Development includes reverse engineering, runtime improvements, optimization, debugging, testing and release management.
+> LCS Recomp is an independent fan project developed and maintained in my spare time.
+>
+> I define the project's direction, technical architecture, features, development priorities and implementation strategies.
+
+> [!NOTE]
+> **AI-Assisted Development**
+>
+> This project uses **Anthropic's Claude** and local language models as development tools to accelerate code implementation.
+>
+> - **My responsibilities:** Project planning, technical concepts, architectural decisions, problem-solving, feature design, optimization strategies, code review, testing and release management.
+> - **AI assistance:** Writing, modifying and analyzing code based on my technical requirements and instructions.
+>
+> I decide what is implemented, changed, redesigned or removed, and how existing systems should be improved. No architectural, technical or project-related decisions are delegated to AI.
+>
+> AI is a tool used to accelerate development, not an autonomous developer. The project's direction, creative and technical decisions, quality control and final responsibility remain entirely mine.
 
 > [!WARNING]
 > LCS Recomp is currently in **Public Beta**.
