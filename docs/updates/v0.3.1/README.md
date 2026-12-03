@@ -585,7 +585,7 @@ Custom boot movies can be installed by placing compatible MPEG files in the game
 
 ## Screenshot Gallery
 
-A few more screenshots from development builds. Each camera angle is shown only once.
+A few more screenshots from development builds.
 
 [![Liberty City at sunset](screenshots/showcase-city-sunset.png)](screenshots/showcase-city-sunset.png)
 
