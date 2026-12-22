@@ -194,10 +194,18 @@ This update also marks a major milestone in the project and lays the groundwork 
 
 ### Extended World Distance
 
-| Original Draw Distance | Extended Native World Distance |
-| :---: | :---: |
-| [![Original Draw Distance](docs/updates/v0.3.1/screenshots/world-distance-harbour-original.png)](docs/updates/v0.3.1/screenshots/world-distance-harbour-original.png) | [![Extended World Distance](docs/updates/v0.3.1/screenshots/world-distance-harbour-extended.png)](docs/updates/v0.3.1/screenshots/world-distance-harbour-extended.png) |
-| [![Original Skyline](docs/updates/v0.3.1/screenshots/world-distance-skyline-original.png)](docs/updates/v0.3.1/screenshots/world-distance-skyline-original.png) | [![Extended Skyline](docs/updates/v0.3.1/screenshots/world-distance-skyline-extended.png)](docs/updates/v0.3.1/screenshots/world-distance-skyline-extended.png) |
+The new native world rendering path allows supported static geometry to remain visible at considerably greater distances. The following comparisons show the difference in building detail, bridge construction, vegetation and distant skyline visibility across six matching viewpoints, during daylight, sunset and nighttime.
+
+| Scene | Standard Draw Distance | Extended Native World Distance |
+| :--- | :---: | :---: |
+| **Bridge Construction** | [![Bridge Construction — Standard](docs/updates/v0.3.1/screenshots/draw-distance-comparison/bridge-construction-standard.webp)](docs/updates/v0.3.1/screenshots/draw-distance-comparison/bridge-construction-standard.webp) | [![Bridge Construction — Extended](docs/updates/v0.3.1/screenshots/draw-distance-comparison/bridge-construction-extended.webp)](docs/updates/v0.3.1/screenshots/draw-distance-comparison/bridge-construction-extended.webp) |
+| **Waterfront Road at Sunset** | [![Waterfront Road at Sunset — Standard](docs/updates/v0.3.1/screenshots/draw-distance-comparison/waterfront-road-sunset-standard.webp)](docs/updates/v0.3.1/screenshots/draw-distance-comparison/waterfront-road-sunset-standard.webp) | [![Waterfront Road at Sunset — Extended](docs/updates/v0.3.1/screenshots/draw-distance-comparison/waterfront-road-sunset-extended.webp)](docs/updates/v0.3.1/screenshots/draw-distance-comparison/waterfront-road-sunset-extended.webp) |
+| **Harbour Skyline at Sunset** | [![Harbour Skyline at Sunset — Standard](docs/updates/v0.3.1/screenshots/draw-distance-comparison/harbour-skyline-sunset-standard.webp)](docs/updates/v0.3.1/screenshots/draw-distance-comparison/harbour-skyline-sunset-standard.webp) | [![Harbour Skyline at Sunset — Extended](docs/updates/v0.3.1/screenshots/draw-distance-comparison/harbour-skyline-sunset-extended.webp)](docs/updates/v0.3.1/screenshots/draw-distance-comparison/harbour-skyline-sunset-extended.webp) |
+| **Hillside Waterfront at Night** | [![Hillside Waterfront at Night — Standard](docs/updates/v0.3.1/screenshots/draw-distance-comparison/hillside-waterfront-night-standard.webp)](docs/updates/v0.3.1/screenshots/draw-distance-comparison/hillside-waterfront-night-standard.webp) | [![Hillside Waterfront at Night — Extended](docs/updates/v0.3.1/screenshots/draw-distance-comparison/hillside-waterfront-night-extended.webp)](docs/updates/v0.3.1/screenshots/draw-distance-comparison/hillside-waterfront-night-extended.webp) |
+| **City Skyline at Night** | [![City Skyline at Night — Standard](docs/updates/v0.3.1/screenshots/draw-distance-comparison/city-skyline-night-standard.webp)](docs/updates/v0.3.1/screenshots/draw-distance-comparison/city-skyline-night-standard.webp) | [![City Skyline at Night — Extended](docs/updates/v0.3.1/screenshots/draw-distance-comparison/city-skyline-night-extended.webp)](docs/updates/v0.3.1/screenshots/draw-distance-comparison/city-skyline-night-extended.webp) |
+| **Elevated Road** | [![Elevated Road — Standard](docs/updates/v0.3.1/screenshots/draw-distance-comparison/elevated-road-standard.webp)](docs/updates/v0.3.1/screenshots/draw-distance-comparison/elevated-road-standard.webp) | [![Elevated Road — Extended](docs/updates/v0.3.1/screenshots/draw-distance-comparison/elevated-road-extended.webp)](docs/updates/v0.3.1/screenshots/draw-distance-comparison/elevated-road-extended.webp) |
+
+*Screenshots captured from matching viewpoints. Traffic, pedestrians and other changing world effects may differ between captures. Click any image to view it in full resolution.*
 
 <p align="center">
   <a href="docs/updates/v0.3.1/README.md">
