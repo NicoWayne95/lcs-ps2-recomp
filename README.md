@@ -18,7 +18,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Target-100%25%20Native-2ea44f?style=flat-square" alt="100% Native Target">
   <img src="https://img.shields.io/github/stars/NicoWayne95/lcs-ps2-recomp?style=flat-square" alt="GitHub Stars">
-  <img src="https://img.shields.io/github/last-commit/NicoWayne95/lcs-ps2-recomp/native-vulkan?style=flat-square" alt="Last Commit">
 </p>
 
 <p align="center">
