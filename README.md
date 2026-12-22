@@ -22,9 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="docs/native-vulkan/screenshots/elevated-road-dusk.webp">
-    <img src="docs/native-vulkan/screenshots/elevated-road-dusk.webp" width="100%" alt="Liberty City — Native Vulkan">
-  </a>
+  <img src="docs/native-vulkan/screenshots/LCS_Recomp_Native.png" alt="LCS Recomp – Native Vulkan" width="600">
 </p>
 
 <p align="center">
