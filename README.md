@@ -1,4 +1,3 @@
-
 <h1 align="center">Liberty City Stories. Recompiled for PC.</h1>
 
 <p align="center">
@@ -155,86 +154,103 @@ Experience Liberty City with higher rendering resolutions, improved performance,
 ## <a id="latest-release"></a>Latest Public Release
 
 <p align="center">
-  <img src="docs/features/v0.3.0.png" width="100%" alt="LCS Recomp v0.3.0 — Performance & Quality of Life Update">
+  <img src="docs/updates/v0.3.1/screenshots/LCs_Recomp.png" width="100%" alt="LCS Recomp v0.3.1 — Holiday Update">
 </p>
 
-<h3 align="center">v0.3.0 — Performance & Quality of Life Update</h3>
+<h3 align="center">v0.3.1 — Holiday Update</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Released-November%2024%2C%202026-555555?style=flat-square" alt="Release Date">
+  <img src="https://img.shields.io/badge/Released-December%2022%2C%202026-555555?style=flat-square" alt="Release Date">
   <img src="https://img.shields.io/badge/Status-Available-2ea44f?style=flat-square" alt="Available">
 </p>
 
-One of the largest technical updates to LCS Recomp so far, introducing substantial improvements to rendering performance, frame pacing, resource management and PC-focused features.
+**Welcome back to Liberty City!**
 
-| Performance & Rendering | Features & Quality of Life |
+Just in time for the holidays, LCS Recomp v0.3.1 introduces the biggest update yet: extended world draw distances, native widescreen and ultrawide support, completely rebuilt keyboard and mouse controls, significant performance improvements and a wide range of new PC features.
+
+This update also marks a major milestone in the project and lays the groundwork for the next phase of native development.
+
+### Update Highlights
+
+| Graphics & Rendering | Gameplay & Controls |
 | :--- | :--- |
-| Reduced CPU rendering overhead | PCSX2-compatible HD texture packs |
-| Optimized native rendering paths | SMAA anti-aliasing |
-| Improved frame pacing | Configurable HDR output |
-| Faster resource processing | Adjustable text size |
-| Improved world streaming | Controller vibration |
-| Reduced unnecessary GPU work | Automatic monitor detection |
+| Extended world distance up to 2,500 meters | Completely rebuilt native keyboard and mouse controls |
+| Adjustable LOD distance up to 300% | Fully customizable in-game key bindings |
+| Native widescreen and ultrawide up to 48:9 | Crouching support |
+| Native world geometry rendering | PC-style keyboard cheats |
+| Expanded HD world texture support | Mouse-controlled map navigation |
+| Customizable HUD layouts | Improved high-FPS gameplay |
+| Expanded graphics and display settings | 240 FPS limiter and uncapped frame rates |
+
+| Performance & Technology | PC Features & Customization |
+| :--- | :--- |
+| Native traffic pathfinding | Built-in trainer |
+| Native collision calculations for supported paths | Free camera with controller support |
+| Native texture lookup and processing | Redesigned Recomp overlay |
+| Optimized CPU and GPU workloads | 13 selectable overlay themes |
+| Improved model and texture caching | Custom startup movies |
+| Improved frame pacing | Lossless PNG screenshots |
+| Reduced PS2 hardware dependencies | Optional blue beta Police and Enforcer vehicles |
+
+### Extended World Distance
+
+| Original Draw Distance | Extended Native World Distance |
+| :---: | :---: |
+| [![Original Draw Distance](docs/updates/v0.3.1/screenshots/world-distance-harbour-original.png)](docs/updates/v0.3.1/screenshots/world-distance-harbour-original.png) | [![Extended World Distance](docs/updates/v0.3.1/screenshots/world-distance-harbour-extended.png)](docs/updates/v0.3.1/screenshots/world-distance-harbour-extended.png) |
+| [![Original Skyline](docs/updates/v0.3.1/screenshots/world-distance-skyline-original.png)](docs/updates/v0.3.1/screenshots/world-distance-skyline-original.png) | [![Extended Skyline](docs/updates/v0.3.1/screenshots/world-distance-skyline-extended.png)](docs/updates/v0.3.1/screenshots/world-distance-skyline-extended.png) |
 
 <p align="center">
-  <a href="https://github.com/NicoWayne95/lcs-ps2-recomp/releases/tag/v0.3.0">
-    <img src="https://img.shields.io/badge/View-Full%20Release%20Notes-2878c7?style=for-the-badge&logo=github" alt="Full Release Notes">
+  <a href="docs/updates/v0.3.1/README.md">
+    <img src="https://img.shields.io/badge/Explore-Update%20Showcase-2878c7?style=for-the-badge" alt="Update Showcase">
+  </a>
+  <a href="https://github.com/NicoWayne95/lcs-ps2-recomp/releases/tag/v0.3.1">
+    <img src="https://img.shields.io/badge/View-Full%20Patch%20Notes-2878c7?style=for-the-badge&logo=github" alt="Full Patch Notes">
   </a>
   <a href="https://github.com/NicoWayne95/lcs-ps2-recomp/releases/latest">
     <img src="https://img.shields.io/badge/Download-Latest%20Release-238636?style=for-the-badge&logo=github" alt="Download Latest Release">
   </a>
 </p>
 
-> [!TIP]
-> Already have LCS Recomp installed?
->
-> Open your existing launcher and check for the latest compatible game update. Reinstalling the launcher is normally not required.
+> [!IMPORTANT]
+> v0.3.1 remains a Public Beta. Some features require further testing, particularly extended world rendering, ultrawide configurations and gameplay timing at high frame rates.
 
-<p align="center">
-  <a href="docs/updates/README.md">Browse Previous Updates</a>
-</p>
+> [!TIP]
+> Already have LCS Recomp installed? Back up your savegames and follow the update instructions provided with the latest release.
+
+**Happy Holidays and enjoy your return to Liberty City!**
 
 ---
 
 ## <a id="development"></a>Development Activity
 
-<p>
-  <img src="https://img.shields.io/badge/Current%20Development-v0.3.1-2878c7?style=flat-square" alt="Current Development">
-  <img src="https://img.shields.io/badge/Status-In%20Development-E97132?style=flat-square" alt="In Development">
-</p>
+### The Next Chapter — Fully Native Development
 
-Development continues between public releases.
+v0.3.1 marks the final major update built around the current development approach. Future major development will focus on **100% decompilation and a fully native game implementation**, with maintenance and bug fixes for the existing beta still possible.
 
-The next update focuses on further refining the PC experience, improving existing systems and addressing community-reported issues.
+Static recompilation has provided the foundation for bringing Liberty City Stories to PC. The next phase focuses on understanding the remaining game systems and replacing PS2-specific processing and hardware dependencies with native implementations designed for modern platforms.
 
-### Recent Development Highlights
+The goal is to preserve the original gameplay, missions and visual identity while building a more maintainable, extensible PC runtime.
 
-| Development | Description | Status |
-| :--- | :--- | :--- |
-| Expanded PC menus | Reorganized controls and display configuration | Implemented in development build |
-| Screen settings | Monitor selection, resolution scaling and frame synchronization | Development build |
-| Graphics settings | Dedicated rendering configuration | Development build |
-| HDR settings | Dedicated HDR configuration menu | Development build |
-| Interface settings | HUD layout, visibility and text scaling | Development build |
-| Extras menu | Additional optional enhancements | Development build |
-| Beta police cars | Optional blue and white LCPD appearance | Visually implemented |
-| Frame-rate limit | Maximum gameplay frame rate of 180 FPS | Development build |
-| Mouse aiming | Investigation of crosshair and projectile inconsistencies | Investigating |
-| Memory management | Further resource and memory optimization | Planned |
-| Launcher | New architecture and faster preparation workflow | Planned |
+| Development Area | Direction |
+| :--- | :--- |
+| Decompilation | Analyze and document the remaining original game functions |
+| Native Game Code | Implement remaining gameplay and engine systems as native PC code |
+| Rendering | Reduce remaining PS2-specific graphics processing and dependencies |
+| Game Directory | Adopt a PC-style game directory inspired by classic GTA PC releases |
+| Asset Management | Reorganize user-provided game assets into IMG archives |
+| Modding | Develop a native Modloader and an extensible modding workflow |
+| Launcher | Build a new, lightweight cross-platform launcher |
+| Platforms | Lay the groundwork for future Linux and macOS runtime support |
 
 > [!NOTE]
-> Development features may not yet be included in the latest public release. Implementation, testing and release readiness are separate development stages.
+> These are development goals, not features of v0.3.1 or confirmed release commitments. The current version still uses recompiled PS2 game code alongside native systems. A cross-platform launcher does not imply native game runtime support on every platform.
 
-### Development Resources
-
-| Resource | Description |
-| :--- | :--- |
-| [v0.3.1 Development Showcase](docs/updates/v0.3.1/README.md) | Upcoming changes and development screenshots |
-| [Update History](docs/updates/README.md) | Previous updates and development milestones |
-| [Repository Activity](https://github.com/NicoWayne95/lcs-ps2-recomp/commits/main/) | Recent public repository commits |
-| [Open Issues](https://github.com/NicoWayne95/lcs-ps2-recomp/issues) | Bug reports and feature requests |
-| [Discussions](https://github.com/NicoWayne95/lcs-ps2-recomp/discussions) | Community feedback and development discussions |
+<p align="center">
+  <a href="#roadmap"><strong>Development Roadmap</strong></a> ·
+  <a href="docs/updates/v0.3.1/README.md">v0.3.1 Showcase</a> ·
+  <a href="https://github.com/NicoWayne95/lcs-ps2-recomp/commits/main/">Repository Activity</a> ·
+  <a href="https://github.com/NicoWayne95/lcs-ps2-recomp/discussions">Discussions</a>
+</p>
 
 ---
 
@@ -246,25 +262,25 @@ The next update focuses on further refining the PC experience, improving existin
       <h3>Graphics & Display</h3>
       <ul>
         <li>DirectX 11 rendering</li>
-        <li>Internal resolution scaling</li>
-        <li>Widescreen support</li>
+        <li>Original PS2 resolution and scalable internal resolution</li>
+        <li>Native aspect ratios from 4:3 to 48:9</li>
+        <li>World draw distance up to 2,500 m</li>
+        <li>Adjustable LOD distance</li>
         <li>SMAA, SMAA 2X and SMAA 4X</li>
         <li>16× anisotropic filtering</li>
-        <li>Configurable vehicle reflections</li>
-        <li>Original trails and glow effects</li>
-        <li>Configurable HDR output</li>
+        <li>Configurable reflections, trails, glow and HDR output</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h3>Performance & Gameplay</h3>
       <ul>
-        <li>Playable open-world gameplay</li>
-        <li>Original missions and cutscenes</li>
-        <li>High-refresh-rate gameplay</li>
-        <li>Optimized native rendering paths</li>
-        <li>Improved frame pacing</li>
-        <li>Improved world streaming</li>
-        <li>Resource management improvements</li>
+        <li>Open-world gameplay, original missions and cutscenes</li>
+        <li>240 FPS frame limiter and uncapped mode</li>
+        <li>Native pathfinding and supported collision calculations</li>
+        <li>Native world geometry and texture processing</li>
+        <li>Improved particle and gameplay timing</li>
+        <li>Optimized frame pacing and resource management</li>
+        <li>Crouching support and PC-style keyboard cheats</li>
         <li>Local savegames and backups</li>
       </ul>
     </td>
@@ -273,27 +289,27 @@ The next update focuses on further refining the PC experience, improving existin
     <td width="50%" valign="top">
       <h3>Controls & Input</h3>
       <ul>
-        <li>Xbox controller support</li>
-        <li>PlayStation controller support</li>
-        <li>Native keyboard and mouse input</li>
-        <li>Adjustable controller vibration</li>
-        <li>Adaptive button prompts</li>
-        <li>Mouse-wheel weapon switching</li>
-        <li>Mouse-controlled camera</li>
-        <li>Classic controller configurations</li>
+        <li>Rebuilt native keyboard and mouse input</li>
+        <li>38 configurable on-foot and vehicle actions</li>
+        <li>Up to three bindings per action</li>
+        <li>Separate mouse aiming sensitivity</li>
+        <li>Dynamic input prompts and mouse-driven map navigation</li>
+        <li>Mouse wheel weapon selection, radio switching and scope zoom</li>
+        <li>Xbox and PlayStation controller support</li>
+        <li>Adjustable aim stick sensitivity and rumble</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h3>PC Enhancements</h3>
       <ul>
-        <li>Compatible PCSX2 texture packs</li>
-        <li>Adjustable text size</li>
-        <li>Toggleable HUD</li>
-        <li>Automatic monitor detection</li>
-        <li>Free Camera mode</li>
-        <li>Native audio and video playback</li>
-        <li>Persistent configuration</li>
-        <li>Performance diagnostics</li>
+        <li>Expanded in-game settings menu</li>
+        <li>HD HUD and world texture pack compatibility</li>
+        <li>Three customizable HUD layouts</li>
+        <li>Built-in trainer and free camera</li>
+        <li>13 Recomp overlay themes</li>
+        <li>Compact FPS display and performance diagnostics</li>
+        <li>Lossless PNG screenshots</li>
+        <li>Custom boot movies and optional beta police vehicles</li>
       </ul>
     </td>
   </tr>
@@ -306,98 +322,80 @@ The next update focuses on further refining the PC experience, improving existin
 </p>
 
 <details>
+<summary><strong>In-Game Settings & Controls</strong></summary>
+
+| Menu | Options |
+| :--- | :--- |
+| Screen Settings | Resolution, monitor, display mode, aspect ratio, synchronization, frame limiter and brightness |
+| Graphic Settings | Draw distance, anti-aliasing, texture filtering, reflections, trails and glow |
+| HDR Settings | Paper white, peak brightness, highlights, highlight start and saturation |
+| Interface Settings | HUD visibility and layout, text size, subtitles |
+| Controller Setup | Layout, inversion, prompts, aim stick sensitivity and rumble |
+| Keyboard & Mouse | On-foot and vehicle bindings, mouse sensitivity and separate aiming sensitivity |
+| Extras | HD textures, Beta Police Cars and Body Follows Aim |
+
+Display categories include Restore Defaults. Settings are persisted in `lcs.ini`.
+
+</details>
+
+<details>
 <summary><strong>HD Texture Pack Support</strong></summary>
 
-<br>
+Compatible PCSX2 texture replacements can be loaded directly by LCS Recomp, without PCSX2 installed. v0.3.1 expands support to world textures, including supported geometry in the native renderer.
 
-LCS Recomp supports compatible PCSX2 texture replacement packs for supported textures.
+- PNG and DDS (BC1, BC2, BC3 and BC7), including embedded DDS mipmaps.
+- Original hash-based texture filenames must be kept intact.
+- PNG takes priority when both formats exist for the same texture hash.
+- HD textures can be enabled or disabled during gameplay via **Display → Extras → HD Textures**.
 
-Features include:
-
-- Automatic recognition of supported replacement textures.
-- Support for 4-bit and 8-bit palettized textures.
-- HD HUD elements, icons, radar, maps and fonts.
-- Background texture loading.
-- Original textures remain visible until replacements are ready.
-
-### Installation
-
-Place the texture pack's `SLUS-21423` folder inside the `textures` directory next to `LCSrecomp.exe`.
+Place the replacement files in:
 
 ```text
-LCS Recomp/
-├── LCSrecomp.exe
+game/
+├── lcs.ini
 └── textures/
     └── SLUS-21423/
         └── replacements/
             └── ...
 ```
 
-HD texture packs are optional and are not distributed with LCS Recomp.
-
-Compatibility with individual texture packs may vary.
+Region-suffixed textures and separately supplied mip levels are not yet supported; some pixel fonts retain their original appearance. Texture packs are optional and are not distributed with LCS Recomp.
 
 </details>
 
 <details>
 <summary><strong>HDR Output — Stage 1</strong></summary>
 
-<br>
+Configurable HDR presentation is available on compatible displays. v0.3.1 adds a live SDR preview for comparing the effect of HDR settings.
 
-LCS Recomp supports configurable HDR presentation on compatible displays.
-
-Available configuration options include:
-
-- Paper-white brightness.
-- Peak brightness.
-- Highlight intensity.
-- Highlight start.
-- Saturation.
-
-The current HDR implementation enhances the original game's SDR presentation for HDR-compatible displays.
-
-It is not a fully native HDR rendering pipeline.
-
-Native HDR rendering remains a long-term development goal.
-
-Enabling or disabling HDR output requires a game restart.
+The current implementation enhances the original SDR presentation. It is not a fully native HDR renderer, and HUD brightness is still affected by HDR. Enabling or disabling HDR output requires a game restart.
 
 </details>
 
 <details>
-<summary><strong>Controller Compatibility & Original Input Behavior</strong></summary>
+<summary><strong>Trainer, Free Camera & Recomp Overlay</strong></summary>
 
-<br>
+| Shortcut | Function |
+| :--- | :--- |
+| F1 | Help |
+| F2 | Video / HUD settings |
+| F3 | Trainer |
+| F4 | Performance overlay / compact FPS / off |
+| F8 | Free camera |
+| F9 | Toggle HUD |
+| F12 | Lossless PNG screenshot |
+| Ctrl + F10 | Developer diagnostics |
 
-LCS Recomp aims to preserve the original controller experience while introducing additional PC input options.
-
-Supported configurations include:
-
-- Compatible Xbox controllers.
-- Compatible PlayStation controllers.
-- Adjustable controller vibration.
-- Adaptive controller button prompts.
-- Native keyboard and mouse input.
-
-Original DualShock-style button glyphs can be displayed through compatible HD HUD texture packs.
-
-Pressure-sensitive DualShock 3 input requires compatible drivers. Actual behavior depends on the controller, driver configuration and game input implementation.
+The trainer includes vehicle spawning and favorites, weapons, weather, time, wanted level and other gameplay adjustments. Free camera supports mouse and keyboard and compatible controllers. The most recent trainer layout and persistence improvements still require verification.
 
 </details>
 
 <details>
 <summary><strong>Native Audio & Video</strong></summary>
 
-<br>
+Native playback supports the original radio stations, music, sound effects, dialogue, mission and cutscene audio and introductory movies.
 
-Native audio and video implementations support the original game's:
-
-- Radio stations.
-- Music and sound effects.
-- Ambient audio.
-- Dialogue and mission audio.
-- Cutscene audio.
-- Introductory movie playback.
+Custom startup movies can be placed in the game's `movies/` directory as `Logo.mpg` and `GTAtitles.mpg` (also `.mpeg`). If a replacement cannot be loaded, the original movie is used.
 
 </details>
 
@@ -405,127 +403,65 @@ Native audio and video implementations support the original game's:
 
 ## <a id="performance"></a>Rendering & Performance
 
-Performance optimization is one of the main development priorities of LCS Recomp.
+v0.3.1 reduces overhead in the remaining PS2-oriented execution paths while expanding the amount of work handled natively by the PC runtime.
 
-The runtime combines recompiled PlayStation 2 game code with increasingly optimized native PC implementations.
+### Performance Benchmarks
 
-### Performance Highlights
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <strong>Traffic-Heavy Benchmark</strong>
-      <br><br>
-      <h2>+60–70%</h2>
-      Higher measured FPS
-    </td>
-    <td align="center" width="33%">
-      <strong>Frame Time</strong>
-      <br><br>
-      <h2>~4.5–4.8 ms</h2>
-      Compared with ~7.5–7.8 ms
-    </td>
-    <td align="center" width="33%">
-      <strong>Frame Pacing</strong>
-      <br><br>
-      <h2>0.1%</h2>
-      Frames exceeding 10 ms
-    </td>
-  </tr>
-</table>
-
-These results represent historical internal benchmarks collected during v0.3.0 development on an NVIDIA RTX 4090 system.
-
-Actual performance improvements depend on hardware, graphics settings, resolution and scene complexity.
-
-### Optimization Areas
-
-| Area | Improvements |
-| :--- | :--- |
-| Native Rendering | World geometry, vehicles, skinning and GPU resource reuse |
-| CPU Efficiency | Scheduling, allocations and command submission |
-| Frame Presentation | Synchronization and reduced rendering queue depth |
-| GPU Efficiency | Reduced redundant uploads and unnecessary processing |
-| World Streaming | Persistent decompression cache and asynchronous processing |
-| Resource Management | Mesh caching, texture reuse and background cleanup |
-
-<details>
-<summary><strong>View Detailed Internal Benchmark Results</strong></summary>
-
-<br>
-
-| Test Scenario | Previous Build | v0.3.0 Benchmark |
+| Test Scenario | Before | v0.3.1 Development Benchmark |
 | :--- | ---: | ---: |
-| Portland Police Station — heavy traffic | ~130 FPS | **~210–225 FPS** |
-| Frame time in the same scene | ~7.5–7.8 ms | **~4.5–4.8 ms** |
-| Command-chain buffer reuse | 118 FPS | **145 FPS** |
-| Frames exceeding 10 ms | 3.3% | **0.1%** |
-| Free camera — ground toward water | 247 FPS | **330 FPS** |
-| Free camera — above the city | 154 FPS | **170 FPS** |
-| Free camera — toward another island | 224 FPS | **277 FPS** |
+| Portland Tunnel | 47–59 FPS | **130–180 FPS** |
+| Busy city scene | 127 FPS | **156 FPS** |
+| Red Light District / Pay 'n' Spray | 132–139 FPS | **157–173 FPS** |
+| World distance 2,500 m, 200% internal resolution, SMAA | Not available | **174–210 FPS** |
 
-> [!NOTE]
-> These are historical development benchmarks, not guaranteed gameplay performance.
->
-> Results above 180 FPS were obtained using internal benchmark configurations.
->
-> The current v0.3.1 development build enforces a maximum gameplay frame rate of 180 FPS.
-
-</details>
-
-<details>
-<summary><strong>View Technical Rendering Architecture</strong></summary>
-
-<br>
-
-Current native rendering and runtime improvements include:
-
-- Native rendering of eligible static world geometry.
-- Persistent GPU buffers for supported world meshes.
-- Shared vehicle geometry.
-- Native shader-based vehicle environment mapping.
-- Optimized character and vehicle skinning.
-- Faster mesh identification and visibility checks.
-- Reduced PlayStation 2 Graphics Synthesizer overhead.
-- Improved synchronization between native and PS2-oriented rendering paths.
-
-The native rendering paths are used where their behavior has been sufficiently validated.
-
-Compatible fallback paths remain available for operations that require them.
+<sub>Internal measurements collected on a Ryzen 9 9950X3D, NVIDIA GeForce RTX 4090 and 64 GB DDR5 system. The Pay 'n' Spray follow-up also had more vehicles on screen. Results describe specific scenes and configurations, not guaranteed performance on all hardware.</sub>
 
 ### Resource Management
 
-- Reference-based texture processing.
-- Redundant texture upload detection.
-- Improved palette reuse.
-- Expanded GPU mesh caching.
-- Incremental cache eviction.
-- Asynchronous texture processing.
-- Reusable command buffers.
+| Affected Cache | Before | After |
+| :--- | ---: | ---: |
+| Cached models | 156,000 | **2,485** |
+| Cached textures | 9,063 | **3,401** |
+| Rigid mesh cache | 490 MB | **5 MB** |
 
-### World Streaming
+These figures refer to individual resource caches, not total game memory usage. Adaptive RAM/VRAM budgets and background preloading remain subject to further testing.
 
-- Persistent level decompression caching.
-- Additional texture worker threads.
-- Reduced main-thread resource creation.
-- Background cache cleanup.
-- Improved loading behavior during island transitions.
+<details>
+<summary><strong>Native Engine Improvements</strong></summary>
+
+- Native path searches reduce traffic-generation overhead.
+- Supported sphere and line collision calculations execute natively.
+- Cached GPU textures are reused without redundant PS2 texture transfers.
+- World geometry is loaded directly from the original island files into shared GPU buffers.
+- Native visibility checks, geometry batching and GPU clipping reduce unnecessary rendering.
+- Invisible ferry smoke is skipped and particle timing is corrected.
+- Cache deduplication and incremental cleanup reduce frame-time spikes.
+- PS2 clock synchronization has been improved.
+- Detection of AMD X3D cache cores and Intel P-cores is implemented; wider CPU testing is pending.
+
+The extended world renderer currently focuses on supported static geometry on the current island. The original execution paths remain in use where native replacements are not yet ready. Additional near-world rendering, prop visibility, instancing and multithreaded visibility changes require validation.
 
 </details>
 
 <details>
-<summary><strong>CPU Compatibility & Optimization</strong></summary>
+<summary><strong>Historical v0.3.0 Benchmarks</strong></summary>
 
-<br>
+| Test Scenario | Previous Build | v0.3.0 Development Benchmark |
+| :--- | ---: | ---: |
+| Portland Police Station — heavy traffic | ~130 FPS | ~210–225 FPS |
+| Frame time in the same scene | ~7.5–7.8 ms | ~4.5–4.8 ms |
+| Frames exceeding 10 ms in an isolated test | 3.3% | 0.1% |
 
-The launcher automatically selects an appropriate build configuration during game preparation.
+These historical tests may use different settings and should not be combined with the v0.3.1 benchmarks to calculate a general performance gain.
 
-- AVX2-optimized builds for compatible processors.
-- AVX-compatible builds for older supported processors.
+[Full v0.3.0 release notes](https://github.com/NicoWayne95/lcs-ps2-recomp/releases/tag/v0.3.0)
 
-No manual CPU optimization selection is normally required.
+</details>
 
-Actual compatibility depends on the complete CPU and operating system configuration.
+<details>
+<summary><strong>CPU Compatibility</strong></summary>
+
+The existing launcher selects an AVX or AVX2 build according to the supported CPU capabilities. Compatibility and performance on older hardware still require wider testing. The frame-rate limiter now includes 240 FPS and a genuinely uncapped mode; high-FPS gameplay is not fully validated.
 
 </details>
 
@@ -533,60 +469,35 @@ Actual compatibility depends on the complete CPU and operating system configurat
 
 ## <a id="screenshots"></a>Screenshots
 
-Experience Liberty City with its original visual identity and optional PC-focused enhancements.
-
 > [!NOTE]
-> The latest screenshots were captured with an optional **HD HUD texture pack** enabled.
->
-> HD texture packs are not included with LCS Recomp.
->
-> Some screenshots represent internal development builds.
+> Screenshots include optional third-party HD HUD texture packs and development builds. Texture packs are not included with LCS Recomp.
+
+### Liberty City
+
+<p align="center">
+  <a href="docs/updates/v0.3.1/screenshots/showcase-city-sunset.png">
+    <img src="docs/updates/v0.3.1/screenshots/showcase-city-sunset.png" width="100%" alt="Liberty City at sunset">
+  </a>
+</p>
+
+| Shopping District | Downtown |
+| :---: | :---: |
+| [![Shopping District](docs/updates/v0.3.1/screenshots/showcase-shopping-district.png)](docs/updates/v0.3.1/screenshots/showcase-shopping-district.png) | [![Downtown](docs/updates/v0.3.1/screenshots/showcase-downtown.png)](docs/updates/v0.3.1/screenshots/showcase-downtown.png) |
+| [![Ferry at sunset](docs/updates/v0.3.1/screenshots/showcase-ferry-sunset.png)](docs/updates/v0.3.1/screenshots/showcase-ferry-sunset.png) | [![Pay n Spray](docs/updates/v0.3.1/screenshots/showcase-pay-n-spray.png)](docs/updates/v0.3.1/screenshots/showcase-pay-n-spray.png) |
 
 ### PC Features & Settings
 
-<p align="center">
-  <a href="docs/updates/v0.3.1/screenshots/menu-controller-setup.png">
-    <img src="docs/updates/v0.3.1/screenshots/menu-controller-setup.png" width="32%" alt="Controller Configuration">
-  </a>
-  <a href="docs/updates/v0.3.1/screenshots/menu-screen-settings.png">
-    <img src="docs/updates/v0.3.1/screenshots/menu-screen-settings.png" width="32%" alt="Screen Settings">
-  </a>
-  <a href="docs/updates/v0.3.1/screenshots/menu-graphics-settings.png">
-    <img src="docs/updates/v0.3.1/screenshots/menu-graphics-settings.png" width="32%" alt="Graphics Settings">
-  </a>
-</p>
-
-<p align="center">
-  <sub>Controller configuration · Screen settings · Graphics settings</sub>
-</p>
-
-<p align="center">
-  <a href="docs/FEATURES.md">
-    <img src="https://img.shields.io/badge/View-PC%20Feature%20Showcase-2878c7?style=for-the-badge" alt="View PC Feature Showcase">
-  </a>
-</p>
-
-### Gameplay Screenshots
-
-<p align="center">
-  <a href="docs/updates/v0.3.1/screenshots/beta-police-car-side.png">
-    <img src="docs/updates/v0.3.1/screenshots/beta-police-car-side.png" width="32%" alt="Optional Blue Beta LCPD Police Car">
-  </a>
-  <a href="docs/screenshots/sunset-railway.webp">
-    <img src="docs/screenshots/sunset-railway.webp" width="32%" alt="Liberty City Railway at Sunset">
-  </a>
-  <a href="docs/screenshots/downtown-street.webp">
-    <img src="docs/screenshots/downtown-street.webp" width="32%" alt="Downtown Liberty City">
-  </a>
-</p>
-
-<p align="center">
-  <sub>Beta police car appearance · Liberty City sunset · Downtown streets</sub>
-</p>
+| Screen Settings | Graphic Settings |
+| :---: | :---: |
+| [![Screen Settings](docs/updates/v0.3.1/screenshots/menu-screen-settings.png)](docs/updates/v0.3.1/screenshots/menu-screen-settings.png) | [![Graphic Settings](docs/updates/v0.3.1/screenshots/menu-graphics-settings.png)](docs/updates/v0.3.1/screenshots/menu-graphics-settings.png) |
+| [![HDR Settings](docs/updates/v0.3.1/screenshots/menu-hdr-settings.png)](docs/updates/v0.3.1/screenshots/menu-hdr-settings.png) | [![Controller Settings](docs/updates/v0.3.1/screenshots/menu-controller-setup.png)](docs/updates/v0.3.1/screenshots/menu-controller-setup.png) |
 
 <p align="center">
   <a href="docs/GALLERY.md">
     <img src="https://img.shields.io/badge/View-Full%20Screenshot%20Gallery-2878c7?style=for-the-badge" alt="View Full Screenshot Gallery">
+  </a>
+  <a href="docs/updates/v0.3.1/README.md">
+    <img src="https://img.shields.io/badge/View-v0.3.1%20Showcase-2878c7?style=for-the-badge" alt="v0.3.1 Showcase">
   </a>
 </p>
 
@@ -642,7 +553,7 @@ No manual compilation or programming knowledge is required for normal installati
 
 1. Open the existing LCS Recomp Launcher.
 2. Check for available updates.
-3. Install the latest compatible game update.
+3. Install the latest compatible game update following the release instructions.
 4. Allow download, verification and preparation to complete.
 5. Start the game normally.
 
@@ -660,7 +571,7 @@ Backing up savegames before major updates is recommended.
 | Setting | Recommendation |
 | :--- | :--- |
 | Frame Rate | 60 FPS as a conservative baseline |
-| Input Device | Controller |
+| Input Device | Keyboard & mouse or controller |
 | Controller Layout | Classic |
 | Resolution | Adjust according to available performance |
 | Anti-Aliasing | SMAA |
@@ -668,7 +579,7 @@ Backing up savegames before major updates is recommended.
 | HD Textures | Optional |
 | HDR | Optional on compatible displays |
 
-Higher frame rates remain experimental in some gameplay scenarios.
+Higher frame rates remain experimental in some gameplay scenarios. If a mission or mechanic behaves unexpectedly, retry at 30 or 60 FPS.
 
 </details>
 
@@ -699,20 +610,20 @@ Only download LCS Recomp from the official repository and verify downloaded file
 
 ## Known Issues & Limitations
 
-LCS Recomp remains under active development.
-
 | Area | Current Limitation |
 | :--- | :--- |
-| Mouse Aiming | Crosshair and projectile accuracy require further improvements |
-| World Draw Distance | Original streaming and LOD limitations remain |
-| High-FPS Gameplay | Further mission, animation and physics validation required |
-| HDR | Additional UI brightness and presentation work required |
-| Memory Management | Further optimization planned |
-| Hardware Compatibility | Additional testing on older hardware required |
-| HD Texture Packs | Compatibility may vary between replacement packs |
-| Stability | Long-session and mission compatibility testing remains ongoing |
+| Keyboard & Mouse | Crosshair accuracy and selected camera and scope behavior still require verification |
+| High-FPS Gameplay | Some mission timers, animations, physics and gameplay mechanics require further testing |
+| World Rendering | Extended detailed geometry primarily covers the current island; dynamic objects and some LOD transitions remain limited |
+| Aspect Ratios | 16:9 has been tested; other ratios require further validation |
+| Performance | Dense traffic, visible smoke and fire may still limit performance, especially at high internal resolution |
+| Memory | Growth during extended free-camera sessions is under investigation |
+| HDR | HUD brightness still follows HDR settings; the pipeline is not fully native HDR |
+| HD Textures | Region-suffixed files, separate mip levels and some pixel fonts remain unsupported |
+| Hardware | Wider CPU and GPU compatibility and CPU-affinity testing are required |
+| Rendering | A localized dark road in Staunton remains under investigation |
 
-For individual bugs and current investigations, refer to the GitHub issue tracker.
+For current issues and troubleshooting, check the [issue tracker](https://github.com/NicoWayne95/lcs-ps2-recomp/issues). If a gameplay bug occurs at high FPS, test whether it also occurs at 30 or 60 FPS.
 
 <p align="center">
   <a href="https://github.com/NicoWayne95/lcs-ps2-recomp/issues">
@@ -731,142 +642,48 @@ For individual bugs and current investigations, refer to the GitHub issue tracke
   <img src="docs/features/roadmap-banner.png" width="100%" alt="LCS Recomp Development Roadmap">
 </p>
 
-Development focuses on performance, stability, compatibility and optional PC enhancements while preserving the original gameplay experience.
+### Phase 1 — Decompilation & Native Engine
 
-### Active Development Priorities
+- Continue toward complete decompilation and a clean, maintainable native codebase.
+- Replace remaining PS2 hardware-dependent execution paths with native implementations.
+- Preserve original mission behavior, game logic, rendering accuracy and asset compatibility.
+- Rework remaining systems, including vehicle and pedestrian rendering, animation and skinning, dynamic lighting, audio processing and graphics effects.
+- Continue profiling, stability testing and support for older hardware.
 
-| Development Area | Status |
-| :--- | :--- |
-| Native rendering optimization | Ongoing |
-| CPU and GPU efficiency | Ongoing |
-| Performance on older hardware | Ongoing |
-| Stability and compatibility testing | Ongoing |
-| PC settings and menu improvements | Development build |
-| Mouse aiming accuracy | Investigating |
-| Memory usage optimization | Planned |
+### Phase 2 — PC Game Structure & Mod Support
 
-### Upcoming Development Goals
+- Introduce a directory structure inspired by the original GTA PC releases.
+- Reorganize game assets extracted from the user's own supported ISO into IMG archives.
+- Implement a native Modloader and improve asset inspection and replacement workflows.
+- Support flexible modding while keeping an unmodified baseline available.
 
-| Feature | Development Goal |
-| :--- | :--- |
-| Launcher Redesign | New architecture and improved usability |
-| Faster Game Preparation | Reduced compilation and installation times |
-| Extended Draw Distance | Improved streaming and LOD handling |
-| Controller Support | Additional compatibility and refinements |
-| Gameplay Timing | Further high-FPS compatibility improvements |
-| HD Texture Support | Expanded replacement compatibility |
-| Developer Tools | Improved diagnostics and inspection tools |
+### Phase 3 — New Launcher & Platform Support
 
-### Long-Term Goals
+- Build a lighter launcher with a cleaner interface and streamlined game preparation.
+- Improve dependency handling, download and update workflows, progress reporting and recovery.
+- Develop a cross-platform launcher for Windows, Linux and macOS.
+- Investigate native runtime and renderer support on additional platforms independently of launcher support.
 
-| Feature | Development Goal |
-| :--- | :--- |
-| Native HDR Rendering | Fully native HDR rendering pipeline |
-| Cross-Platform Launcher | Linux and macOS launcher compatibility |
-| Additional Runtime Platforms | Investigation of native platform support |
-| Modding | Improved modding and asset inspection capabilities |
-| Trainer System | Optional in-game gameplay and developer tools |
-| Build Reproducibility | Cleaner and more accessible development workflows |
+### Ongoing Beta Maintenance
 
-<details>
-<summary><strong>Detailed Rendering & Graphics Roadmap</strong></summary>
-
-<br>
-
-- Improve native rendering accuracy.
-- Reduce remaining PS2 Graphics Synthesizer overhead.
-- Improve synchronization between native and fallback rendering paths.
-- Optimize world geometry processing.
-- Improve vehicle reflection accuracy and efficiency.
-- Develop functional extended world draw distance.
-- Improve HDR presentation and UI brightness.
-- Investigate native HDR rendering.
-- Expand texture replacement compatibility.
-
-</details>
-
-<details>
-<summary><strong>Detailed Performance & Compatibility Roadmap</strong></summary>
-
-<br>
-
-- Reduce CPU-side rendering overhead.
-- Optimize render worker and GS processing stages.
-- Reduce unnecessary memory transfers.
-- Improve memory allocation and resource lifetime management.
-- Improve performance on older CPUs and GPUs.
-- Improve frame-time consistency.
-- Expand profiling and diagnostics.
-- Improve long-session stability.
-- Expand mission and hardware compatibility testing.
-
-</details>
-
-<details>
-<summary><strong>Detailed Launcher Roadmap</strong></summary>
-
-<br>
-
-A new launcher architecture is planned.
-
-Development goals include:
-
-- Redesigned user interface.
-- Improved installation workflows.
-- Faster game preparation.
-- More efficient compilation.
-- Improved dependency management.
-- Clearer download and build progress.
-- Improved error reporting.
-- Improved recovery options.
-- Better update management.
-- Linux and macOS launcher compatibility.
-
-Cross-platform launcher support does not automatically provide native game runtime support on those platforms.
-
-</details>
+Bug fixes, community feedback, gameplay timing corrections, performance optimization and compatibility testing remain important. Future public maintenance builds of the current beta may be released as needed.
 
 > [!NOTE]
-> Roadmap items represent development goals, not confirmed release commitments.
->
-> No specific release dates are promised for individual features.
+> The phases describe development priorities rather than a fixed schedule. Complete decompilation, a fully native runtime, mod support and platform expansion are goals, not completed features of v0.3.1. No release dates are promised.
 
 ---
 
 ## <a id="documentation"></a>Documentation & Resources
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="docs/FEATURES.md">PC Feature Showcase</a></h3>
-      Expanded menus, controls, graphics settings, HDR, interface options and extras.
-    </td>
-    <td width="50%">
-      <h3><a href="docs/GALLERY.md">Screenshot Gallery</a></h3>
-      Explore gameplay screenshots, vehicles and the atmosphere of Liberty City.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="docs/updates/README.md">Update History</a></h3>
-      Previous releases, development showcases and individual version documentation.
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/NicoWayne95/lcs-ps2-recomp/releases">Public Releases</a></h3>
-      Available downloads, release notes and distributed builds.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/NicoWayne95/lcs-ps2-recomp/issues">Issue Tracker</a></h3>
-      Known bugs, compatibility reports and feature requests.
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/NicoWayne95/lcs-ps2-recomp/discussions">Community Discussions</a></h3>
-      Development discussions, feedback and community testing.
-    </td>
-  </tr>
-</table>
+| Resource | Description |
+| :--- | :--- |
+| [v0.3.1 Holiday Update](https://github.com/NicoWayne95/lcs-ps2-recomp/releases/tag/v0.3.1) | Latest release and full patch notes |
+| [v0.3.1 Showcase](docs/updates/v0.3.1/README.md) | Development screenshots and technical background |
+| [PC Feature Showcase](docs/FEATURES.md) | PC controls, display options and enhancements |
+| [Screenshot Gallery](docs/GALLERY.md) | Gameplay and visual comparisons |
+| [Release History](https://github.com/NicoWayne95/lcs-ps2-recomp/releases) | Previous public builds and release notes |
+| [Issue Tracker](https://github.com/NicoWayne95/lcs-ps2-recomp/issues) | Bug reports, compatibility and features |
+| [Community Discussions](https://github.com/NicoWayne95/lcs-ps2-recomp/discussions) | Feedback and development discussions |
 
 ---
 
@@ -893,7 +710,7 @@ I'm particularly interested in real-world performance results on older and mid-r
 
 | Information | Example |
 | :--- | :--- |
-| Game Version | v0.3.0 |
+| Game Version | v0.3.1 |
 | CPU | AMD Ryzen 5 5600X |
 | GPU | NVIDIA RTX 3060 |
 | RAM | 16 GB |
@@ -927,36 +744,17 @@ Comparisons between releases are especially helpful when using identical graphic
 
 ## Source Code & Development
 
-LCS Recomp builds upon existing open-source recompilation projects and includes custom runtime modifications and native PC implementations.
+LCS Recomp builds upon existing open-source recompilation projects and incorporates custom native implementations and runtime improvements. The next development phase aims to progressively replace PS2-dependent systems with thoroughly understood, maintainable native code.
 
 Development priorities include:
 
-- Reproducible builds.
-- Cleaner source code organization.
-- Improved technical documentation.
-- Expanded automated testing.
-- Performance profiling.
-- Consistent third-party attribution.
-- Separation of copyrighted game data from distributable code.
+- Complete decompilation and native implementation.
+- Cleaner code organization and reproducible builds.
+- Technical documentation, profiling and practical validation.
+- Expanded automated testing and compatibility checks.
+- Consistent third-party attribution and separation of copyrighted assets from distributable code.
 
-The project remains a personal hobby and learning project.
-
-<details>
-<summary><strong>AI-Assisted Development</strong></summary>
-
-<br>
-
-LCS Recomp is developed with assistance from AI tools, including Claude and locally running language models.
-
-These tools assist with research, code exploration, reverse engineering, implementation, debugging, profiling and testing.
-
-AI-generated code is not automatically considered correct or production-ready.
-
-Changes require technical review, integration and practical validation.
-
-Project direction, development decisions, testing and release responsibility remain mine.
-
-</details>
+LCS Recomp remains an independently maintained solo hobby project. AI tools assist with code implementation, research and debugging; project direction, architecture, testing and release decisions remain my responsibility.
 
 ---
 
@@ -967,7 +765,7 @@ LCS Recomp builds upon the work of existing open-source projects and their contr
 | Project | Contribution | License |
 | :--- | :--- | :--- |
 | [PS2Recomp — ran-j](https://github.com/ran-j/PS2Recomp) | Static PS2 recompilation and foundational runtime | GPL-3.0 |
-| [GTA Vice City Stories Recomp — gothamor](https://github.com/gothamor/gta-vcs-recomp) | Technical Ideas | GPL-3.0 |
+| [GTA Vice City Stories Recomp — gothamor](https://github.com/gothamor/gta-vcs-recomp) | Technical reference and derived runtime components | GPL-3.0 |
 | [HCTP Recomp — BigDaddyJRich](https://github.com/BigDaddyJRich/hctp-recomp) | VU1 recompilation foundation | GPL-3.0 |
 | [Kenney Input Prompts](https://kenney.nl/assets/input-prompts) | Controller, keyboard and mouse icon assets | CC0 1.0 |
 
@@ -1046,7 +844,7 @@ Users must provide their own legally obtained copy of the supported game.
   <a href="https://github.com/NicoWayne95/lcs-ps2-recomp/releases/latest">Download</a> ·
   <a href="docs/FEATURES.md">Features</a> ·
   <a href="docs/GALLERY.md">Screenshots</a> ·
-  <a href="docs/updates/README.md">Updates</a> ·
+  <a href="https://github.com/NicoWayne95/lcs-ps2-recomp/releases">Updates</a> ·
   <a href="https://github.com/NicoWayne95/lcs-ps2-recomp/discussions">Community</a>
 </p>
 
