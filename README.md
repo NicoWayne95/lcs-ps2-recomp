@@ -55,6 +55,48 @@
 </p>
 
 ---
+## The Next Chapter — Native Vulkan
+
+> [!IMPORTANT]
+> **My full development focus has now shifted to the Native Vulkan build.**
+>
+> The goal is a 100% native implementation of Liberty City Stories, based on complete decompilation and a Vulkan renderer, rather than continuing to extend the existing PS2 recompilation runtime.
+>
+> This is not simply a transition from DirectX 11 to Vulkan. It represents a fundamental redevelopment of the game's underlying architecture, engine systems and rendering pipeline.
+>
+> The current DirectX 11 public beta remains available for download. Bug fixes and maintenance updates may still be released as needed, but all major new features, architectural improvements and long-term development are now focused on Native Vulkan.
+
+<p align="center">
+  <a href="https://github.com/NicoWayne95/lcs-ps2-recomp/tree/native-vulkan">
+    <img src="https://img.shields.io/badge/Explore-Native%20Vulkan%20Development-2878c7?style=for-the-badge&logo=github" alt="Native Vulkan Development">
+  </a>
+</p>
+
+---
+
+### Current Development Focus
+
+| Development Area | Priority | Status |
+| :--- | :---: | :--- |
+| Fully native game implementation | Primary | Active development |
+| Native Vulkan renderer | Primary | Active development |
+| Complete decompilation | Primary | Development goal |
+| Native world rendering and streaming | High | Native implementation |
+| Visibility, culling and LOD systems | High | Native implementation |
+| Gameplay and engine systems | High | Native implementation |
+| PC-style game directory | High | Planned |
+| IMG-based asset management | High | Planned |
+| Native Modloader and modding support | High | Planned |
+| Cross-platform launcher | Medium | Planned |
+| Native HDR rendering | Long-term | Planned |
+| DirectX 11 public beta | Maintenance | Bug fixes as needed |
+
+> [!NOTE]
+> The Native Vulkan build is currently under active development and is not yet available as a public release.
+>
+> No release date has been announced.
+
+---
 
 ## Welcome back to Liberty City!
 
