@@ -111,9 +111,9 @@ Experience Liberty City with higher rendering resolutions, improved performance,
     <td align="center" valign="top" width="240">
       <strong>Current Development</strong>
       <br><br>
-      <a href="docs/updates/v0.3.1/README.md">
-        <img src="https://img.shields.io/badge/Version-v0.3.1-2878c7?style=for-the-badge" alt="Development Preview">
-      </a>
+      <a href="https://github.com/NicoWayne95/lcs-ps2-recomp/tree/native-vulkan">
+  <img src="https://img.shields.io/badge/Development-Native%20Vulkan-2878c7?style=for-the-badge" alt="Native Vulkan Development">
+</a>
       <br><br>
       Internal development build
     </td>
